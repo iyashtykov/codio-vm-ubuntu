@@ -11,6 +11,8 @@ codio-tools exec bash -c "df -h | head -3"
 
 **In scripts:** `exec` ends with exit code 0 even when the command fails in the VM. Check the text of the output: a failure starts with `err:`.
 
+The script of the first check is in the tab next to **VM**.
+
 {Check It!|assessment}(test-exec)
 
 {Check It!|assessment}(test-open-app)

@@ -7,18 +7,18 @@
       "action": "close"
     },
     {
+      "path": "#terminal: bash .guides/startup.sh",
+      "panel": 1,
+      "action": "open"
+    },
+    {
       "path": "#vm: ",
       "panel": 0,
       "action": "open"
     },
     {
-      "path": "server/server.py",
-      "panel": 1,
-      "action": "open"
-    },
-    {
       "path": "#preview: https://{{domain3355}}/",
-      "panel": 1,
+      "panel": 0,
       "action": "open"
     }
   ],

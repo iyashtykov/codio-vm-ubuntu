@@ -1,7 +1,7 @@
 {
 // Run button menu
   "commands": {
-    "Restart the web server in the VM": "bash server/start-server.sh",
+    "Restart the web server in the VM": "bash server/start-server.sh restart",
     "Restart sync and port forwarding": "codio-tools kill-all-daemonized; bash .guides/startup.sh",
     "Terminate the VM": "bash checks/terminate.sh"
   },

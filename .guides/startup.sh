@@ -6,6 +6,11 @@
 WORKSPACE="/home/codio/workspace"
 VM_DIR="/home/ubuntu/Desktop/codio-demo"
 
+# A sync can stop copying after the VM restarts: stop the old ones and start them again
+for pid in $(codio-tools daemonized-list | awk -F'|' '$3 ~ /^ *sync *$/ {print $2}'); do
+  codio-tools kill-daemonized "$pid"
+done
+
 # Changes go both ways: box <-> VM
 codio-tools sync "$WORKSPACE/sync/two-way" "$VM_DIR/two-way"
 

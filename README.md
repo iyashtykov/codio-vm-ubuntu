@@ -15,6 +15,8 @@ The same example for Windows: https://github.com/iyashtykov/codio-vm-windows
    VMs must be enabled for the organization.
 2. **Edit Assignments → Add Assignment → Import → Git URL** with this repository's URL.
    Any stack works, Empty Stack too.
+   In a stack with **Autostart Support** (**Tools → Install Software**) `.guides/startup.sh` also runs by itself
+   every time the project starts.
 3. Open the assignment and go through the pages from the first one: it starts sync and port forwarding. At the end run **Terminate the VM** on the last page:
    a stopped VM still costs money.
 

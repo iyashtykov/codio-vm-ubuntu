@@ -6,6 +6,8 @@
 
 Add `--wait` to `start`, `restart` or `stop` to wait until it is finished.
 
+After the VM restarts, a running `sync` or `port-forwarding` can stop working, although `daemonized-list` still shows it. Choose **Restart sync and port forwarding** in the Run menu (top bar).
+
 {Check It!|assessment}(test-restart)
 
 {Check It!|assessment}(test-stop)

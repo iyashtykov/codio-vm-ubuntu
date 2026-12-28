@@ -9,7 +9,9 @@ codio-tools port-forwarding 3355 3344 "bash /home/codio/workspace/server/start-s
 3. On the first connection the last argument is executed: `start-server.sh` copies `server/server.py` to the VM and starts it.
 4. The answer comes from the VM.
 
-**Try it:** change a text in `server/server.py`, choose **Restart the web server in the VM** in the Run menu (top bar) and reload the preview.
+The terminal under the preview runs `.guides/startup.sh`, so port forwarding is on. If the preview shows "502 Bad Gateway" or "504 Gateway Timeout", or "VM starting, please wait." for more than a minute, reload it: a request sent while the web server is still starting may get no answer.
+
+**Try it:** change a text in [server/server.py](open_file server/server.py), choose **Restart the web server in the VM** in the Run menu (top bar) and reload the preview.
 
 **Good to know:** an open preview of this page starts the VM again after you stop it.
 

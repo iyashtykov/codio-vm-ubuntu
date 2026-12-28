@@ -7,17 +7,17 @@
       "action": "close"
     },
     {
-      "path": "#vm: ",
+      "path": "checks/upload-download.sh",
       "panel": 0,
       "action": "open"
     },
     {
-      "path": "checks/upload-download.sh",
-      "panel": 1,
+      "path": "#vm: ",
+      "panel": 0,
       "action": "open"
     }
   ],
-  "layout": "3-cell-tree",
+  "layout": "2-panels-tree",
   "path": [],
   "type": "page",
   "contentType": "markdown",

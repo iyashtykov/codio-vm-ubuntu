@@ -10,7 +10,7 @@
 - `sync/two-way` in the box ↔ `codio-demo/two-way` on the VM desktop
 - `sync/one-way` in the box → `codio-demo/one-way` on the VM desktop
 
-**Try it:** edit `notes.txt` here, then open it in the VM. Change it in the VM and look at the file here.
+**Try it:** edit `notes.txt` in the tab next to **VM**, then open it in the VM. Change it in the VM and look at the tab again.
 
 **Good to know**
 

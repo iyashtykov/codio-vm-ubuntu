@@ -2,8 +2,8 @@
 # sync: a change on either side appears on the other side.
 source checks/lib.sh
 
-# If this sync is already running, the second one does not start
-codio-tools sync "$WORKSPACE/sync/two-way" "$VM_DIR/two-way"
+# Start both syncs again: an old one may not work after a VM restart
+bash .guides/startup.sh > /dev/null
 
 TEXT="from the box $RANDOM"
 echo "$TEXT" > "$WORKSPACE/sync/two-way/from-box.txt"

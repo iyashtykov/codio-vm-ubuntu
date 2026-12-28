@@ -9,7 +9,7 @@ This project is connected to a virtual machine (VM) with Ubuntu. There are two c
 
 Opening the **VM** tab starts the VM. The first start takes about a minute.
 
-The terminal on this page has run `.guides/startup.sh`. It starts folder sync and port forwarding for pages 4 and 5.
+The terminal under the VM has run `.guides/startup.sh`. It starts folder sync and port forwarding for pages 4 and 5.
 
 Try it in the terminal:
 

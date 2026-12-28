@@ -2,8 +2,8 @@
 # sync --one-way: only box -> VM. Files listed in .codio-sync-ignore are skipped.
 source checks/lib.sh
 
-# If this sync is already running, the second one does not start
-codio-tools sync --one-way "$WORKSPACE/sync/one-way" "$VM_DIR/one-way"
+# Start both syncs again: an old one may not work after a VM restart
+bash .guides/startup.sh > /dev/null
 
 TEXT="from the box $RANDOM"
 echo "$TEXT" > "$WORKSPACE/sync/one-way/ignored.log"
