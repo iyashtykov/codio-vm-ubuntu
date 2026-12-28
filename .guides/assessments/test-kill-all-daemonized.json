@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-kill-all-daemonized",
+  "source": {
+    "name": "codio-tools kill-all-daemonized",
+    "showName": true,
+    "instructions": "Stops sync and port forwarding. The checks above start them again.",
+    "command": "codio-tools kill-all-daemonized && codio-tools daemonized-list",
+    "timeoutSeconds": 90,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

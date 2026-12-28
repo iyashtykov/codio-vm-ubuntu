@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-get-host-name",
+  "source": {
+    "name": "codio-tools get-host-name",
+    "showName": true,
+    "instructions": "Host name of the VM.",
+    "command": "codio-tools get-host-name",
+    "timeoutSeconds": 60,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

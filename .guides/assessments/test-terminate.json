@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-terminate",
+  "source": {
+    "name": "Terminate the VM",
+    "showName": true,
+    "instructions": "Runs `terminate` and waits until the status is `INACTIVE`. The VM disk is deleted.\n\nScript: `checks/terminate.sh`",
+    "command": "bash checks/terminate.sh",
+    "timeoutSeconds": 300,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

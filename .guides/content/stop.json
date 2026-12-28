@@ -1,0 +1,22 @@
+{
+  "id": "5200fdcc-d37c-55a7-b8dd-26196cac9046",
+  "title": "7. Restart, stop, terminate",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#terminal: ",
+      "panel": 0,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

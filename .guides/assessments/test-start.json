@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-start",
+  "source": {
+    "name": "codio-tools start --wait",
+    "showName": true,
+    "instructions": "Starts the VM and waits until it is running.",
+    "command": "bash checks/start.sh",
+    "timeoutSeconds": 240,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

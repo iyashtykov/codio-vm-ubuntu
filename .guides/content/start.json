@@ -1,0 +1,27 @@
+{
+  "id": "8e50449a-1be4-577c-871b-e9eb20cfd7fc",
+  "title": "1. Start the VM",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#vm: ",
+      "panel": 0,
+      "action": "open"
+    },
+    {
+      "path": "#terminal: bash .guides/startup.sh",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "3-cell-tree",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-sync-two-way",
+  "source": {
+    "name": "Two-way sync",
+    "showName": true,
+    "instructions": "Changes a file in the box and a file in the VM, and waits until each one appears on the other side.\n\nScript: `checks/sync-two-way.sh`",
+    "command": "bash checks/sync-two-way.sh",
+    "timeoutSeconds": 100,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

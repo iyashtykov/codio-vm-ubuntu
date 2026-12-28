@@ -1,19 +1,15 @@
 {
-// Configure your Run and Preview buttons here.
-
-// Run button configuration
+// Run button menu
   "commands": {
-        "upload and execute server with port 3344": "sh upload_file.sh",
-        "run server with port 3344": "sh run_server.sh",
-        "add permission to binary file": "codio-vm exec chmod +x /home/ubuntu/simple"
+    "Restart the web server in the VM": "bash server/start-server.sh",
+    "Restart sync and port forwarding": "codio-tools kill-all-daemonized; bash .guides/startup.sh",
+    "Terminate the VM": "bash checks/terminate.sh"
   },
 
-// Preview button configuration
+// Preview button menu: port 3355 of the box is forwarded to port 3344 of the VM
   "preview": {
-        "Project Index (static)": "https://{{domain}}/{{index}}",
-        "Current File (static)": "https://{{domain}}/{{filepath}}",
-        "Box URL ping": "https://{{domain3355}}/ping",
-        "Box URL time": "https://{{domain3355}}/time",
-        "Box URL hello": "https://{{domain3355}}/hello/test"
+    "VM web server: /": "https://{{domain3355}}/",
+    "VM web server: /time": "https://{{domain3355}}/time",
+    "VM web server: /hello/test": "https://{{domain3355}}/hello/test"
   }
 }

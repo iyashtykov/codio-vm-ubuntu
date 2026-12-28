@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-sync-one-way",
+  "source": {
+    "name": "One-way sync and ignored files",
+    "showName": true,
+    "instructions": "A change in the box reaches the VM; a change in the VM does not come back; `*.log` files are skipped.\n\nScript: `checks/sync-one-way.sh`",
+    "command": "bash checks/sync-one-way.sh",
+    "timeoutSeconds": 90,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

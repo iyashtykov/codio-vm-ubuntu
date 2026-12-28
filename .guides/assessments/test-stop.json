@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-stop",
+  "source": {
+    "name": "Stop the VM",
+    "showName": true,
+    "instructions": "Runs `stop --wait`. The VM disk is kept.\n\nScript: `checks/stop.sh`",
+    "command": "bash checks/stop.sh",
+    "timeoutSeconds": 240,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

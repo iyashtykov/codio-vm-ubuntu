@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-background",
+  "source": {
+    "name": "Background commands",
+    "showName": true,
+    "instructions": "Runs `daemonized-list`, stops the two-way sync with `kill-daemonized` and starts it again.\n\nScript: `checks/background.sh`",
+    "command": "bash checks/background.sh",
+    "timeoutSeconds": 60,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

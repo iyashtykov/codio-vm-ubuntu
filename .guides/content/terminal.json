@@ -1,0 +1,22 @@
+{
+  "id": "587def16-e95f-501d-851d-2416aac42003",
+  "title": "6. Terminal of the VM",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#vmssh: ",
+      "panel": 0,
+      "action": "open"
+    }
+  ],
+  "layout": "2-panels-tree",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

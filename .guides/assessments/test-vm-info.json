@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-vm-info",
+  "source": {
+    "name": "Start the VM and show its details",
+    "showName": true,
+    "instructions": "Runs `start --wait`, `status`, `ping`, `get-ip`, `get-host-name` and `get-project-info`.\n\nScript: `checks/vm-info.sh`",
+    "command": "bash checks/vm-info.sh",
+    "timeoutSeconds": 180,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

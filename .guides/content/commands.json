@@ -1,0 +1,27 @@
+{
+  "id": "e20fef22-c6c8-5baa-85ca-248be505f270",
+  "title": "2. Run commands",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#vm: ",
+      "panel": 0,
+      "action": "open"
+    },
+    {
+      "path": "checks/exec.sh",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "3-cell-tree",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

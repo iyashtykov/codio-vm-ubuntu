@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-get-project-info",
+  "source": {
+    "name": "codio-tools get-project-info",
+    "showName": true,
+    "instructions": "Project, user, course and assignment of this box.",
+    "command": "codio-tools get-project-info",
+    "timeoutSeconds": 60,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

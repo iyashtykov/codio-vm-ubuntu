@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-exec",
+  "source": {
+    "name": "Run commands in the VM",
+    "showName": true,
+    "instructions": "Runs a command with `exec` and reads its output, then starts a slow command with `exec-async` and waits for its result file.\n\nScript: `checks/exec.sh`",
+    "command": "bash checks/exec.sh",
+    "timeoutSeconds": 60,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

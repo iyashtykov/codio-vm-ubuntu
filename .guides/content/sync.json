@@ -1,0 +1,32 @@
+{
+  "id": "e5768237-6052-5d7c-9a8d-574d580876b6",
+  "title": "4. Sync folders",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#vm: ",
+      "panel": 0,
+      "action": "open"
+    },
+    {
+      "path": "sync/two-way/notes.txt",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "sync/one-way/config.txt",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "3-cell-tree",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-open-app",
+  "source": {
+    "name": "Open Chrome on the VM desktop",
+    "showName": true,
+    "instructions": "Opens Chrome on the VM desktop. Watch the **VM** tab.\n\nScript: `checks/open-app.sh`",
+    "command": "bash checks/open-app.sh",
+    "timeoutSeconds": 60,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

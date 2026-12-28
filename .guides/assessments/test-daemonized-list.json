@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-daemonized-list",
+  "source": {
+    "name": "codio-tools daemonized-list",
+    "showName": true,
+    "instructions": "Background commands and their process ids.",
+    "command": "codio-tools daemonized-list",
+    "timeoutSeconds": 60,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

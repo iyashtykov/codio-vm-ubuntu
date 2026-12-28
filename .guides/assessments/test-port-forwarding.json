@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-port-forwarding",
+  "source": {
+    "name": "Port forwarding",
+    "showName": true,
+    "instructions": "Opens the web server of the VM at `localhost:3355` in the box.\n\nScript: `checks/port-forwarding.sh`",
+    "command": "bash checks/port-forwarding.sh",
+    "timeoutSeconds": 240,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-ping",
+  "source": {
+    "name": "codio-tools ping",
+    "showName": true,
+    "instructions": "Prints `pong` when the VM is ready for commands.",
+    "command": "codio-tools ping",
+    "timeoutSeconds": 60,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

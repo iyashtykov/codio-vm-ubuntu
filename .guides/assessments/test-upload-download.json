@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-upload-download",
+  "source": {
+    "name": "Upload and download",
+    "showName": true,
+    "instructions": "Copies a file and a folder (with a 5 MB file) to the VM and back, and compares them.\n\nScript: `checks/upload-download.sh`",
+    "command": "bash checks/upload-download.sh",
+    "timeoutSeconds": 90,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}

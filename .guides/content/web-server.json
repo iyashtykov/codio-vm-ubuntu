@@ -1,0 +1,32 @@
+{
+  "id": "6d9306c0-8684-5f0c-92ec-367a6fddefd5",
+  "title": "5. Open a web server of the VM",
+  "files": [
+    {
+      "path": "#tabs",
+      "action": "close"
+    },
+    {
+      "path": "#vm: ",
+      "panel": 0,
+      "action": "open"
+    },
+    {
+      "path": "server/server.py",
+      "panel": 1,
+      "action": "open"
+    },
+    {
+      "path": "#preview: https://{{domain3355}}/",
+      "panel": 1,
+      "action": "open"
+    }
+  ],
+  "layout": "3-cell-tree",
+  "path": [],
+  "type": "page",
+  "contentType": "markdown",
+  "teacherOnly": false,
+  "closeTerminalSession": true,
+  "learningObjectives": ""
+}

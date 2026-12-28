@@ -1,0 +1,2 @@
+# Files that `codio-tools sync` skips. The syntax is the same as in .gitignore.
+*.log

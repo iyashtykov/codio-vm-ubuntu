@@ -1,0 +1,31 @@
+{
+  "type": "test",
+  "taskId": "test-restart",
+  "source": {
+    "name": "Restart the VM",
+    "showName": true,
+    "instructions": "Runs `restart --wait`. The files on the VM desktop stay.\n\nScript: `checks/restart.sh`",
+    "command": "bash checks/restart.sh",
+    "timeoutSeconds": 300,
+    "guidance": "",
+    "showGuidanceAfterResponseOption": {
+      "type": "Never"
+    },
+    "maxAttemptsCount": 0,
+    "points": 10,
+    "arePartialPointsAllowed": false,
+    "useMaximumScore": false,
+    "metadata": {
+      "tags": [
+        {
+          "name": "Assessment Type",
+          "value": "Advanced Code Test"
+        }
+      ],
+      "files": [],
+      "opened": []
+    },
+    "bloomsObjectiveLevel": "",
+    "learningObjectives": ""
+  }
+}
